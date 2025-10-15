@@ -14,7 +14,7 @@ displayName="WSMC"
 displayURL="https://github.com/rikka0w0/wsmc"
 logoFile="wsmc_logo.png" #optional
 credits="mokocup"
-authors="Rikka0_0"
+authors="Rikka0_0,qwq"
 # The description text for the mod (multi line!) (#mandatory)
 description='''
 WebSocket wrapper for Minecraft Java

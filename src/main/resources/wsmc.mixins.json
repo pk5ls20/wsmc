@@ -6,7 +6,9 @@
 	"mixins": [
 		"MixinServerConnectionListener",
 		"MixinConnection",
-		"MixinConnectionChInit"
+		"MixinConnectionChInit",
+		"MixinFuckedXaeroMap",
+		"MixinFuckedXaeroMinimapWorldStateUpdater"
 	],
 	"client": [
 		"MixinConnectScreen",

@@ -42,7 +42,7 @@ public class WebSocketClientHandler extends WebSocketHandler {
 	 * This will set your maximum allowable frame payload length.
 	 * Setting this value for big modpack.
 	 */
-	public final static String maxFramePayloadLength = System.getProperty("wsmc.maxFramePayloadLength", "65536");
+	public final static String maxFramePayloadLength = System.getProperty("wsmc.maxFramePayloadLength", "10485760");
 
 	public WebSocketClientHandler(URI uri, String httpHostname) {
 		super("S->C", "C->S");
